@@ -1,0 +1,6 @@
+
+forecast_horizon_weeks: 4
+lead_time_weeks: 2
+service_level: 0.95
+min_training_weeks: 8
+confidence_level: 0.90
